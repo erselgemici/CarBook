@@ -1,0 +1,8 @@
+﻿@model List<ResultAboutDto>
+@foreach (var item in Model.Take(1))
+{
+    <div class="sidebar-box ftco-animate">
+        <h3>@item.title</h3>
+        <p>@item.description</p>
+    </div>
+}
