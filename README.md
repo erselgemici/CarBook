@@ -211,8 +211,5 @@ Bazı örnekler (tam liste Swagger arayüzünde):
 - **TempData'nın tek kullanımlık olması:** Lokasyon bilgisi sayfalar arasında yalnızca `TempData` ile taşınıyordu; sayfa yenilenince değer kayboluyor ve hata çıkıyordu. Değeri adres üzerinden taşıdım.
 - **FluentValidation kaydı:** Validator'lar yanlış assembly tarandığı için hiç çalışmıyordu; `Assembly.GetExecutingAssembly()` çağrısının hangi projeyi döndürdüğüne dikkat etmek gerektiğini öğrendim.
 
-Eksik bıraktıklarım: API adresi arayüz tarafında sabit yazılı, bağlantı cümlesi hâlâ kodun içinde, rezervasyon kaydında tarih bilgisi tutulmuyor ve yönetim panelinin ana sayfasındaki grafikler örnek veriyle çiziliyor.
-
-
 
 [LinkedIn](https://www.linkedin.com/in/ersel-gemici) · [GitHub](https://github.com/erselgemici)
